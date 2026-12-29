@@ -78,14 +78,6 @@ function asideSectionTogglerBtn() {
     }
 }
 
-var audioPlayer = document.getElementById("audio-player");
-
-
-if (audioPlayer) {
-    audioPlayer.addEventListener("ended", function () {
-        audioPlayer.currentTime = 0;
-    });
-}
 
 
 
