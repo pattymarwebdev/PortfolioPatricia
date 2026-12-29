@@ -1,7 +1,7 @@
 
 
 var typed = new Typed(".typing", {
-    strings: ["", "Desenvolvedor Front-end", "Web Designer", "Digital Specialist"],
+    strings: ["", "desenvolvedora front-end júnior", "suporte técnico", "atendimento ao cliente", "Inteligência Artificial"],
     typeSpeed: 100,
     backSpeed: 60,
     loop: true
@@ -91,26 +91,6 @@ audioPlayer.addEventListener("ended", function () {
 
 
 
-document.querySelector(".home-info .btn").addEventListener("click", function () {
-    document.getElementById("password-form").classList.remove("hidden");
-});
-
-
-document.getElementById("password-form").addEventListener("submit", function (event) {
-    event.preventDefault();
-    const password = document.getElementById("password-input").value;
-
-    if (password === "123456789") {
-
-        const pdfUrl = "https://drive.google.com/file/d/1hCUFQLai9gCovEPJb2m8GREim-60b428/view?usp=drive_link";
-        window.open(pdfUrl, "_blank");
-    } else {
-        alert("Senha incorreta. Tente novamente.");
-    }
-});
-document.getElementById("close-btn").addEventListener("click", function () {
-    document.getElementById("password-form").classList.add("hidden");
-});
 document.getElementById('sendEmailButton').addEventListener('click', function () {
     const name = document.getElementById('nameInput').value.trim();
     const email = document.getElementById('emailInput').value.trim();
