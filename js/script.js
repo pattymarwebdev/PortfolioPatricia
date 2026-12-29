@@ -79,13 +79,13 @@ function asideSectionTogglerBtn() {
 }
 
 var audioPlayer = document.getElementById("audio-player");
-var audioPlayer2 = document.getElementById("audio-player2");
 
 
-audioPlayer.addEventListener("ended", function () {
-    audioPlayer2.play();
-    audioPlayer.currentTime = 0;
-});
+if (audioPlayer) {
+    audioPlayer.addEventListener("ended", function () {
+        audioPlayer.currentTime = 0;
+    });
+}
 
 
 
