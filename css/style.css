@@ -483,19 +483,9 @@ h4 {
     margin-right: 10px;
 }
 
-.music-player {
-    position: absolute;
-    bottom: 60px;
-    left: 0;
-    width: 100%;
-    text-align: center;
 
-}
 
-#audio-player {
-    width: 100%;
 
-}
 
 
 .home {
@@ -1088,10 +1078,7 @@ a {
 }
 
 
-.music-player {
-    font-size: 14px;
-    margin-bottom: -20px;
-}
+
 
 
 @media (max-width: 991px) {
@@ -1113,9 +1100,7 @@ a {
     }
 }
 
-.music-player {
-    font-size: 12px;
-}
+
 
 @media (max-width: 767px) {
 
@@ -1132,9 +1117,7 @@ a {
     }
 }
 
-.music-player {
-    font-size: 10px;
-}
+
 /* Mini jogo de entrada */
 .game-intro{position:fixed;inset:0;z-index:999;background:#1b1035 url('../images/game/cenario.jpg') center/cover no-repeat;font-family:inherit;overflow:hidden}
 .game-intro.hidden{display:none!important}
