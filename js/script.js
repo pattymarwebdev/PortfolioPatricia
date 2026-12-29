@@ -112,3 +112,30 @@ document.getElementById('sendEmailButton').addEventListener('click', function ()
 
     window.location.href = "mailto:pattywebdesigner@gmail.com?subject=" + encodeURIComponent(objective) + "&body=" + encodeURIComponent(message);
 });
+
+// Mini jogo de entrada
+(function(){
+    const intro=document.getElementById('game-intro');
+    if(!intro) return;
+    const player=document.getElementById('game-player');
+    const bar=document.getElementById('game-progress-bar');
+    let step=0;
+    function enter(){ intro.classList.add('hidden'); }
+    function jump(){
+        if(intro.classList.contains('hidden')) return;
+        player.classList.add('jump');
+        setTimeout(()=>player.classList.remove('jump'),300);
+        step=Math.min(step+1,4);
+        player.style.left=(7+step*18)+'%';
+        bar.style.width=(step*25)+'%';
+        if(step>=4) setTimeout(enter,650);
+    }
+    document.getElementById('game-jump').addEventListener('click',function(e){e.stopPropagation();jump();});
+    document.getElementById('game-skip').addEventListener('click',function(e){e.stopPropagation();enter();});
+    intro.addEventListener('click',jump);
+    document.addEventListener('keydown',function(e){
+        if(['Space','ArrowUp','ArrowRight'].includes(e.code)){ e.preventDefault(); jump(); }
+        if(e.code==='Enter') enter();
+    });
+    setTimeout(function(){ if(step===0) bar.style.width='8%'; },1200);
+})();
