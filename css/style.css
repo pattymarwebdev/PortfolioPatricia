@@ -38,3 +38,5 @@ body.dark .tags span,body.dark .skills span{background:rgba(255,255,255,.1);colo
 footer{text-align:center;padding:28px;color:var(--muted)}
 @media(max-width:900px){.projects{grid-template-columns:repeat(2,1fr)}.hero-card{grid-template-columns:1fr}.robot-wrap{min-height:320px}}
 @media(max-width:760px){.topbar{flex-wrap:wrap}.menu-btn{display:block}.tools{margin-left:auto}.nav{display:none;width:100%;flex-direction:column;gap:6px;padding-top:10px}.nav.open{display:flex}.nav a{padding:12px;border-radius:14px;background:rgba(109,40,217,.08)}.projects{grid-template-columns:1fr}.hero-card{padding:28px 20px;border-radius:26px}h1{font-size:36px}.lead{font-size:16px}.actions .btn{flex:1;justify-content:center}.bubble{width:56px;height:56px;font-size:20px}}
+
+.tech-icons span{width:72px;height:72px;display:flex;align-items:center;justify-content:center;padding:14px}.tech-icons img{width:44px;height:44px}
