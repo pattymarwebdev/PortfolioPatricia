@@ -19,6 +19,29 @@
 </head>
 
 <body>
+    <div class="game-intro" id="game-intro" aria-label="Mini jogo de entrada do portfólio">
+        <div class="game-shade"></div>
+        <div class="game-card">
+            <h1>Ajude a Patrícia a chegar no portfólio</h1>
+            <p>Toque na tela, aperte espaço ou seta para pular os obstáculos, pegar os cristais e entrar na porta.</p>
+        </div>
+        <div class="game-actions">
+            <button class="game-btn" id="game-jump" type="button">Pular</button>
+            <button class="game-btn secondary" id="game-skip" type="button">Pular jogo e entrar</button>
+        </div>
+        <div class="game-stage" id="game-stage">
+            <img class="game-crystal one" src="images/game/cristal-amarelo.png" alt="">
+            <img class="game-crystal two" src="images/game/cristal-roxo.png" alt="">
+            <img class="game-crystal three" src="images/game/cristal-amarelo.png" alt="">
+            <div class="game-obstacle one">&lt;/&gt;</div>
+            <div class="game-obstacle two">bug</div>
+            <div class="game-obstacle three">Wi-Fi</div>
+            <img class="game-door" src="images/game/porta.png" alt="Porta de entrada do portfólio">
+            <img class="game-player" id="game-player" src="images/game/boneca.png" alt="Personagem Patrícia">
+        </div>
+        <div class="game-progress"><span id="game-progress-bar"></span></div>
+    </div>
+
 
     <div class="main-container">
         <div class="aside">
