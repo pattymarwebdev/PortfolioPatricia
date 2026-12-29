@@ -22,7 +22,7 @@ for (let i = 0; i < totalNavList; i++) {
         updateNav(target);
         removeBackSection();
         addBackSection(target);
-        if (window.innerWidth < 1200) {
+        if (window.innerWidth < 1200 && aside.classList.contains("open")) {
             asideSectionTogglerBtn();
         }
     });
