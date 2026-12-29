@@ -1158,3 +1158,23 @@ body.dark .game-card{background:rgba(24,14,48,.82);color:#fff}
 .game-progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffd43b,#a855f7,#38bdf8);transition:width .25s ease}
 @keyframes floatCrystal{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 @media(max-width:767px){.game-card{left:14px;right:14px;top:14px;max-width:none;padding:14px 16px}.game-card p{font-size:14px}.game-actions{top:auto;right:14px;bottom:48px}.game-player{left:4%;bottom:12%}.game-door{right:2%;bottom:10%}.game-obstacle{width:42px;height:42px}.game-crystal{width:40px}}
+
+/* Pac-Man de entrada + ajustes mobile */
+.pac-intro{position:fixed;inset:0;z-index:999;background:radial-gradient(circle at top,#3b1666,#120826 58%,#070313);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:18px;overflow:auto}
+.pac-intro.hidden{display:none!important}
+.pac-card{text-align:center;max-width:620px}
+.pac-kicker{color:#ffd43b;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px}
+.pac-card h1{font-size:clamp(26px,5vw,46px);line-height:1.05;margin:0 0 8px}
+.pac-card p{margin:0;line-height:1.45}
+.pac-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+#pac-canvas{width:min(88vw,420px);height:min(88vw,420px);background:#09041d;border:3px solid var(--skin-color);border-radius:22px;box-shadow:0 0 35px rgba(168,85,247,.45)}
+.pac-controls{display:grid;grid-template-columns:repeat(3,54px);grid-template-areas:". up ." "left down right";gap:8px}
+.pac-controls button{height:48px;border:0;border-radius:16px;background:rgba(255,255,255,.14);color:#fff;font-size:22px;font-weight:800}
+.pac-controls [data-dir=up]{grid-area:up}.pac-controls [data-dir=left]{grid-area:left}.pac-controls [data-dir=down]{grid-area:down}.pac-controls [data-dir=right]{grid-area:right}
+.pac-score{margin:0;font-weight:800;color:#ffd43b}
+.home-highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px;max-width:760px}
+.home-highlights div{background:var(--bg-black-100);border:1px solid var(--bg-black-50);border-radius:18px;padding:16px}
+.home-highlights strong{display:block;color:var(--skin-color);font-size:18px;margin-bottom:6px}
+.home-highlights span{color:var(--text-black-700);line-height:1.4}
+@media(max-width:1199px){.section.open{left:0}.aside{z-index:30}.aside .logo a{font-size:22px;letter-spacing:2px}.aside .logo{top:34px}}
+@media(max-width:767px){.home-highlights{grid-template-columns:1fr}.section{padding:0 18px}.home .home-info h3{font-size:24px;line-height:1.25}.typing{white-space:normal}.pac-intro{justify-content:flex-start}}
