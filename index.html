@@ -1,588 +1,84 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio Patrícia Marciano Ferreira</title>
-    <!--CSS FILES-->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/skins/color-1.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <!--STYLE SWITCHER-->
-    <link rel="stylesheet" href="css/skins/color-1.css" class="alternate-style" title="color-1" disabled>
-    <link rel="stylesheet" href="css/skins/color-2.css" class="alternate-style" title="color-2" disabled>
-    <link rel="stylesheet" href="css/skins/color-3.css" class="alternate-style" title="color-3" disabled>
-    <link rel="stylesheet" href="css/skins/color-4.css" class="alternate-style" title="color-4" disabled>
-    <link rel="stylesheet" href="css/skins/color-5.css" class="alternate-style" title="color-5" disabled>
-    <link rel="stylesheet" href="css/style-switcher.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patricia Ferreira | Portfólio</title>
+<meta name="description" content="Patricia Ferreira — Desenvolvedora Front-end Júnior, Suporte Técnico e Inteligência Artificial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-    <div class="pac-intro" id="pac-intro" aria-label="Mini jogo estilo Pac-Man de entrada do portfólio">
-        <div class="pac-card">
-            <p class="pac-kicker">Patrícia Marciano Ferreira</p>
-            <h1>Coma os cristais e entre no portfólio</h1>
-            <p>Use as setas, WASD ou os botões na tela. Pegue todos os pontinhos para abrir a entrada.</p>
-            <div class="pac-actions">
-                <button class="game-btn" id="pac-start" type="button">Jogar</button>
-                <button class="game-btn secondary" id="pac-skip" type="button">Pular jogo e entrar</button>
-            </div>
-        </div>
-        <canvas id="pac-canvas" width="420" height="420" aria-label="Jogo estilo Pac-Man"></canvas>
-        <div class="pac-controls" aria-label="Controles do jogo">
-            <button type="button" data-dir="up">↑</button>
-            <button type="button" data-dir="left">←</button>
-            <button type="button" data-dir="down">↓</button>
-            <button type="button" data-dir="right">→</button>
-        </div>
-        <p class="pac-score" id="pac-score">Cristais: 0</p>
+<header class="topbar">
+  <a class="logo" href="#inicio">Patricia <span>Ferreira</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+  <nav class="nav" id="nav">
+    <a href="#inicio">Início</a><a href="#quem-sou">Quem sou</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a>
+  </nav>
+  <div class="tools">
+    <div class="colors" aria-label="Cores do tema">
+      <button data-color="#6d28d9" style="--c:#6d28d9" aria-label="Roxo"></button>
+      <button data-color="#2563eb" style="--c:#2563eb" aria-label="Azul"></button>
+      <button data-color="#db2777" style="--c:#db2777" aria-label="Rosa"></button>
+      <button data-color="#0891b2" style="--c:#0891b2" aria-label="Ciano"></button>
     </div>
-
-
-
-    <div class="main-container">
-        <div class="aside">
-            <div class="logo">
-                <a href="#"><span>Patrícia</span> Ferreira</a>
-            </div>
-            <div class="nav-toggler">
-                <span></span>
-            </div>
-            <ul class="nav">
-                <li><a href="#home" class="active"><i class="fa fa-home"></i><span>Home</span></a></li>
-                <li><a href="#about"><i class="fa fa-user"></i><span>Quem sou</span></a></li>
-                <li><a href="#services"><i class="fa fa-list"></i><span>Serviços</span></a></li>
-                <li><a href="#portfolio"><i class="fa fa-briefcase"></i><span>Portfolio</span></a></li>
-                <li><a href="#contact"><i class="fa fa-comments"></i><span>Contato</span></a></li>
-            </ul>
-            <!--PLAYER DE MUSICA-->
-        </div>
-
-        <div class="main-content">
-            <section class="home active section" id="home">
-                <div class="container">
-                    <div class="row">
-                        <div class="home-info padd-15">
-                            <h3 class="hello">Olá!<br> meu nome é <span class="name">Patrícia Marciano Ferreira</span></h3>
-                            <h3 class="my-profession">Sou <span class="typing"></span></h3>
-                            <p>Desenvolvedora front-end júnior, com experiência em suporte técnico, atendimento ao cliente, web design e uso frequente de Inteligência Artificial para criar soluções digitais práticas.</p>
-                            <a href="https://www.linkedin.com/in/patriciamarciano" target="_blank" class="btn">LinkedIn</a> <a href="https://github.com/pattymarwebdev" target="_blank" class="btn">GitHub</a>
-                        </div>
-                        <div class="home-img padd-15">
-                            <img src="images/hero.png" alt="">
-                        </div>
-
-                    </div>
-                </div>
-            </section>
-
-            <section class="about section" id="about">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>Quem sou</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="about-content padd-15">
-                            <div class="row">
-                                <div class="about-text padd-15">
-                                    <h3>Sou Patrícia Marciano Ferreira, <span>desenvolvedora front-end júnior</span></h3>
-                                    <p>Profissional de tecnologia com experiência em suporte técnico, atendimento ao cliente, web design e serviços digitais. Formação Full Stack DevClub em andamento, com foco em front-end usando HTML, CSS, JavaScript e React, além de Git, GitHub, Figma e Canva. Uso frequente de Inteligência Artificial para prompts, textos, imagens, vídeos, pesquisa, organização e automação de tarefas simples.</p>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="personal-info padd-15">
-                                    <div class="row">
-                                        <div class="info-item padd-15">
-                                            <p>Área : <span>Front-end Júnior</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Também atuo : <span>Suporte Técnico</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Linkedin : <span>patriciamarciano/</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>E-mail : <span>pattywebdesigner@gmail.com</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Formação : <span>Full Stack DevClub em andamento</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Fone : <span>+55 34 99903-5964</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Cidade : <span>Uberlândia/MG</span></p>
-                                        </div>
-                                        <div class="info-item padd-15">
-                                            <p>Disponibilidade : <span>Home office</span></p>
-                                        </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="buttons padd-15">
-                                            <a href="#contact" data-section-index="1" class="btn hire-me">Contate -
-                                                me</a>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="skills padd-15">
-                                    <div class="row">
-                                        <div class="skill-item padd-15">
-                                            <h5>CSS</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style="width: 86%;"></div>
-                                                <div class="skill-percent">86%</div>
-                                            </div>
-                                        </div>
-                                        <div class="skill-item padd-15">
-                                            <h5>Bootstrap</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style="width:56%;"></div>
-                                                <div class="skill-percent">56%</div>
-                                            </div>
-                                        </div>
-                                        <div class="skill-item padd-15">
-                                            <h5>HTML</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style="width: 96%;"></div>
-                                                <div class="skill-percent">96%</div>
-                                            </div>
-                                        </div>
-                                        <div class="skill-item padd-15">
-                                            <h5>JS</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style="width:66%;"></div>
-                                                <div class="skill-percent">66%</div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="education padd-15">
-                                    <h3 class="title">Educação</h3>
-                                    <div class="row">
-                                        <div class="timeline-box padd-15">
-                                            <div class="timeline shadow-dark">
-
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i>Ago/2022 - atual
-                                                    </h3>
-                                                    <h4 class="timeline-title">Full Stack - DevClub</h4>
-                                                    <p class="timeline-text">Formação em desenvolvimento Full Stack com foco em front-end, incluindo HTML, CSS, JavaScript, React, Node.js, Git e GitHub, com projetos práticos para portfólio.</p>
-                                                </div>
-
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i>Set/2003 a Maio/2005
-                                                    </h3>
-                                                    <h4 class="timeline-title">WebDesigner-Microcamp Internacional</h4>
-                                                    <p class="timeline-text">O curso de Webdesign na Microcamp
-                                                        Internacional oferece uma abordagem abrangente para desenvolver
-                                                        habilidades em design de sites, abarcando conceitos de layout,
-                                                        usabilidade, e ferramentas como HTML, CSS e Photoshop. Os alunos
-                                                        aprendem a criar interfaces atraentes e funcionais,
-                                                        preparando-os para atuar no mercado de criação web com
-                                                        competência e criatividade.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="experience padd-15">
-                                    <h3 class="title">Experiência</h3>
-                                    <div class="row">
-                                        <div class="timeline-box padd-15">
-                                            <div class="timeline shadow-dark">
-
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i>Maio/2023
-                                                    </h3>
-                                                    <h4 class="timeline-title">Freelancer-Dev Front-end</h4>
-                                                    <p class="timeline-text">Experiência no desenvolvimento de projetos
-                                                        para clientes em geral. Utilizando as
-                                                        linguagens de HTML, CSS e JavaScript. Projetos no portfólio e no GitHub.
-                                                    </p>
-                                                </div>
-
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i>Jan/2019 a Out/2020
-                                                    </h3>
-                                                    <h4 class="timeline-title">Service-Desk - Colégio Nacional</h4>
-                                                    <p class="timeline-text">Gestão eficaz de suporte técnico em duas
-                                                        unidades escolares, incluindo configuração de sistemas e
-                                                        dispositivos. Experiência sólida em administração de eventos
-                                                        escolares e suporte técnico em sala de aula, otimizando a
-                                                        funcionalidade dos equipamentos. Presencial e Remoto</p>
-                                                </div>
-
-                                                <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i>Jan/2010 a Ago/2017
-                                                    </h3>
-                                                    <h4 class="timeline-title">WebDesigner/Especialista Digital-
-                                                        Conaer.com </h4>
-                                                    <p class="timeline-text">Criação e manutenção de websites,
-                                                        identidade visual, artes gráficas, administração de sites em
-                                                        WordPress/Wix/Magento, emissão de NFs eletrônicas, gestão de
-                                                        redes sociais e suporte e atendimento ao cliente.</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="service section" id="services">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>Serviços</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-
-                        <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-code"></i>
-                                </div>
-                                <h4>Desenvolvedora Front-end Júnior</h4>
-                                <p>Criação de projetos e sites com design elegante, paleta de cores refinada e
-                                    responsividade, visando proporcionar uma experiência marcante e memorável para o
-                                    usuário.</p>
-                            </div>
-                        </div>
-
-                        <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-mobile-alt"></i>
-                                </div>
-                                <h4>Suporte Remoto</h4>
-                                <p>Suporte remoto abrangente para auxiliar usuários na operação de programas, manutenção
-                                    de computadores, formatação de arquivos e salvamento de dados e uso de Inteligência Artificial para agilizar tarefas.</p>
-                            </div>
-                        </div>
-
-                        <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-laptop-code"></i>
-                                </div>
-                                <h4>Web Designer</h4>
-                                <p>Designer especializada em plataformas online, criando sites e websites atraentes e
-                                    funcionais para garantir uma experiência de usuário com qualidade.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="portfolio section" id="portfolio">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>Portfolio</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="portfolio-heading padd-15">
-                        </div>
-                    </div>
-                    <div class="row">
-
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/portfolio/portfolio-4.png" alt="">
-                                    <div class="overlay">
-                                        <h3>Mini jogo Mario</h3>
-                                        <p>Utilize a barra de espaço para pular o cano, se o mario encostar, já era, fim
-                                            da linha.</p>
-                                        <a href="https://pattymarwebdev.github.io/projeto-mario/"
-                                            target="_blank">Clique aqui!</a>
-                                    </div>
-                                </div>
-
-                            </div>
-                        </div>
-
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/portfolio/portfolio-2.jpg" alt="">
-                                    <div class="overlay">
-                                        <h3>Calculadora Elegante</h3>
-                                        <p>Realize cálculos de adição, subtração, multiplicação e divisão com
-                                            facilidade.</p>
-                                        <a href="https://pattymarwebdev.github.io/Calculadora/"
-                                            target="_blank">Clique aqui!</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/portfolio/portfolio-8.png" alt="">
-                                    <div class="overlay">
-                                        <h3>Especialista Digital</h3>
-                                        <p>Unindo habilidades em design, tecnologia e suporte para projetos online de
-                                            sucesso.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/portfolio/portfolio-3.PNG" alt="">
-                                    <div class="overlay">
-                                        <h3>Sortei um número.</h3>
-                                        <p>Escolhe um número entre 0 e 1000, clique no botão Sortear</p>
-                                        <a href="https://pattymarwebdev.github.io/Projeto-Sorteador/"
-                                            target="_blank">Clique aqui!</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/portfolio/portfolio-10.JPG" alt="">
-                                    <div class="overlay">
-                                        <h3>Cartão de visita Elegante</h3>
-                                        <p>Transformando ideias em presença digital.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/portfolio/portfolio-7.PNG" alt="">
-                                    <div class="overlay">
-                                        <h3>Procure o contato.</h3>
-                                        <p>Busque o contato acima.</p>
-                                        <a href="https://pattymarwebdev.github.io/Buscador-de-contatos/"
-                                            target="_blank">Clique aqui!</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/portfolio/portfolio-1.jpg" alt="">
-                                    <div class="overlay">
-                                        <h3>Tela de cadastro</h3>
-                                        <p>cadastro de dízimos e ofertas.</p>
-                                        <a href="https://pattymarwebdev.github.io/app-dizimos-ofertas/"
-                                            target="_blank">Clique aqui!</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/portfolio/portfolio-5.jpg" alt="">
-                                    <div class="overlay">
-                                        <h3>Gere sua senha.</h3>
-                                        <p>As senhas geradas são totalmente aleatórias .</p>
-                                        <a href="https://pattymarwebdev.github.io/Gerador-de-senha/"
-                                            target="_blank">Clique aqui!</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/portfolio/portfolio-6.png" alt="">
-                                    <div class="overlay">
-                                        <h3>Conversor de moeda</h3>
-                                        <p>Converta agora.</p>
-                                        <a href="https://pattymarwebdev.github.io/Projeto_conversor-de-moeda/"
-                                            target="_blank">Clique aqui!</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/portfolio/portfolio-12.JPG" alt="">
-                                    <div class="overlay">
-                                        <h3>Pro Master</h3>
-                                        <p>especializado em construção de sites em plataformas online.</p>
-                                        <a href="https://insufilmstriangulo.wixsite.com/isulfilms-triangulo"
-                                            target="_blank">Clique aqui!</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/portfolio/portfolio-14.JPG" alt="">
-                                    <div class="overlay">
-                                        <h3>Suporte Remoto</h3>
-                                        <p>Suporte remoto profissional e personalizado para solucionar suas demandas com
-                                            eficiência.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/portfolio/portfolio-13.JPG" alt="">
-                                    <div class="overlay">
-                                        <h3>Artes Gráficas</h3>
-                                        <p>Artes gráficas cativantes e envolventes para destacar sua marca.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="contact section" id="contact">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>Contate - Me</h2>
-                        </div>
-                    </div>
-                    <h3 class="contact-title padd-15">Você tem alguma dúvida?</h3>
-                    <h4 class="contact-sub-title padd-15">ESTOU À DISPOSIÇÃO.</h4>
-                    <div class="row">
-
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><a href="https://api.whatsapp.com/send?phone=5534999035964"
-                                    target="_blank"><i class="fa-regular fa-comment-dots"></i></a></div>
-                            <h4>Meu contato</h4>
-                            <p>+55 3499903-5964</p>
-                        </div>
-
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><a href="https://maps.app.goo.gl/7HWFwU83gGX5sjx77" target="_blank"><i
-                                        class="fa-regular fa-map"></i></a></div>
-                            <h4>Office</h4>
-                            <p>Uberlândia/MG</p>
-                        </div>
-
-                        <div class="contact-info-item padd-15">
-
-                            <div class="icon"><a href="mailto:pattywebdesigner@gmail.com" target="_blank"><i
-                                        class="fa-regular fa-envelope"></i></a></div>
-                            <h4>E-mail</h4>
-                            <p>pattywebdesigner@gmail.com</p>
-                        </div>
-
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><a href="https://www.linkedin.com/in/patriciamarciano/" target="_blank"><i
-                                        class="fab fa-linkedin-in"></i></a></div>
-                            <h4>Linkedin</h4>
-                            <p>/patriciamarciano</p>
-                        </div>
-
-                    </div>
-                    <h3 class="contact-title padd-15">Envie - me um E-mail</h3>
-                    <h4 class="contact-sub-title padd-15">RESPONDO O MAIS BREVE POSSÍVEL</h4>
-
-                    <div class="row">
-                        <div class="contact-form padd-15">
-                            <div class="row">
-                                <div class="form-item col-6 padd-15">
-                                    <div class="form-group">
-                                        <input type="text" class="form-control" id="nameInput" placeholder="Nome">
-                                    </div>
-                                </div>
-                                <div class="form-item col-6 padd-15">
-                                    <div class="form-group">
-                                        <input type="email" class="form-control" id="emailInput" placeholder="E-mail">
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="form-item col-12 padd-15">
-                                    <div class="form-group">
-                                        <input type="text" class="form-control" id="objectiveInput"
-                                            placeholder="Assunto">
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="form-item col-12 padd-15">
-                                    <div class="form-group">
-                                        <textarea name="" class="form-control" id="messageInput"
-                                            placeholder="Mensagem"></textarea>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="form-item col-12 padd-15">
-                                    <button id="sendEmailButton" type="submit" class="btn">Enviar Mensagem</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </div>
+    <button class="theme-btn" id="themeBtn" aria-label="Alternar tema">🌙</button>
+  </div>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-card">
+    <div class="hero-text">
+      <p class="kicker">Olá, eu sou Patricia Ferreira</p>
+      <h1>Desenvolvedora Front-end Júnior, Suporte Técnico e Inteligência Artificial</h1>
+      <p class="lead">Crio páginas, resolvo problemas técnicos e uso Inteligência Artificial com prompts bem elaborados para transformar ideias em soluções digitais práticas.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projetos">Ver projetos</a>
+        <a class="btn" href="https://www.linkedin.com/in/patriciamarciano" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/pattymarwebdev" target="_blank" rel="noopener">GitHub</a>
+      </div>
     </div>
-    <div class="style-switcher">
-        <div class="style-switcher-toggler s-icon">
-            <i class="fas fa-cog fa-spin"></i>
-        </div>
-        <div class="day-night s-icon">
-            <i class="fas fa-moon"></i>
-        </div>
-        <h4>Theme Colors</h4>
-        <div class="colors">
-            <span class="color-1" onclick="setActiveStyle('color-1')"></span>
-            <span class="color-2" onclick="setActiveStyle('color-2')"></span>
-            <span class="color-3" onclick="setActiveStyle('color-3')"></span>
-            <span class="color-4" onclick="setActiveStyle('color-4')"></span>
-            <span class="color-5" onclick="setActiveStyle('color-5')"></span>
-        </div>
+    <div class="robot-wrap" aria-hidden="true">
+      <div class="bubble b1">•••</div><div class="bubble b2">!</div><div class="bubble b3">⚙</div><div class="bubble b4">🔧</div>
+      <svg class="robot" viewBox="0 0 320 320" role="img" aria-label="Robô animado">
+        <defs><linearGradient id="bodyGrad" x1="0" x2="1"><stop offset="0" stop-color="#93c5fd"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><linearGradient id="faceGrad" x1="0" x2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#312e81"/></linearGradient></defs>
+        <ellipse class="shadow" cx="160" cy="292" rx="72" ry="14" fill="#4c1d95" opacity=".35"/>
+        <line x1="218" y1="58" x2="246" y2="24" stroke="#22d3ee" stroke-width="7" stroke-linecap="round"/><circle cx="250" cy="20" r="8" fill="#22d3ee"/>
+        <ellipse cx="62" cy="150" rx="24" ry="38" fill="#312e81"/><ellipse cx="258" cy="150" rx="24" ry="38" fill="#312e81"/>
+        <rect x="62" y="52" width="196" height="150" rx="76" fill="url(#bodyGrad)"/>
+        <rect x="92" y="82" width="136" height="92" rx="46" fill="url(#faceGrad)"/>
+        <ellipse class="eye" cx="132" cy="124" rx="11" ry="20" fill="#22d3ee"/><ellipse class="eye" cx="188" cy="124" rx="11" ry="20" fill="#22d3ee"/>
+        <path d="M140 150 Q160 166 180 150" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/>
+        <path d="M104 218 Q160 196 216 218 L202 272 Q160 288 118 272 Z" fill="url(#bodyGrad)"/>
+        <ellipse cx="88" cy="238" rx="20" ry="34" fill="#93c5fd" transform="rotate(24 88 238)"/><ellipse cx="232" cy="238" rx="20" ry="34" fill="#a78bfa" transform="rotate(-24 232 238)"/>
+        <circle cx="160" cy="248" r="9" fill="#22d3ee"/>
+      </svg>
     </div>
-
-    <!--JS FILES-->
-    <script src="https://apis.google.com/js/api.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"
-        integrity="sha512-+2pW8xXU/rNr7VS+H62aqapfRpqFwnSQh9ap6THjsm41AxgA0MhFRtfrABS+Lx2KHJn82UOrnBKhjZOXpom2LQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="js/script.js"></script>
-    <script src="js/style-switcher.js"></script>
+  </div>
+</section>
+<section class="section" id="quem-sou"><h2>Quem sou</h2><div class="card">
+<p>Sou Patricia Ferreira, profissional de tecnologia com experiência em suporte técnico, web design e serviços digitais.</p>
+<p>Estou em formação Full Stack pelo DevClub, com foco em desenvolvimento front-end usando HTML, CSS, JavaScript e React.</p>
+<p>Uso Inteligência Artificial com frequência para elaboração de prompts, criação de textos, imagens e vídeos, pesquisa, organização de demandas e automação de tarefas simples.</p>
+<div class="tags"><span>Suporte Técnico</span><span>Front-end</span><span>Inteligência Artificial</span></div></div></section>
+<section class="section" id="habilidades"><h2>Habilidades</h2><div class="skills">
+<span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>Git</span><span>GitHub</span><span>VS Code</span><span>Canva</span><span>Acesso Remoto</span><span>Inteligência Artificial</span><span>Suporte Técnico</span></div></section>
+<section class="section" id="projetos"><h2>Projetos</h2><div class="projects">
+<article class="project"><img src="images/portfolio/portfolio-1.jpg" alt="Portfólio Profissional"><h3>Portfólio Profissional</h3><p>Site pessoal responsivo para apresentar perfil, habilidades e projetos.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://pattymarwebdev.github.io/PortfolioPatricia/" target="_blank" rel="noopener">Ver projeto</a></article>
+<article class="project"><img src="images/portfolio/portfolio-2.jpg" alt="Conversor de Moeda"><h3>Conversor de Moeda</h3><p>Aplicação para conversão de valores entre moedas de forma rápida.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/pattymarwebdev/Projeto_conversor-de-moeda" target="_blank" rel="noopener">Ver no GitHub</a></article>
+<article class="project"><img src="images/portfolio/portfolio-3.PNG" alt="Projeto Sorteador"><h3>Projeto Sorteador</h3><p>Sorteador de números com interface simples e direta.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/pattymarwebdev/Projeto-Sorteador" target="_blank" rel="noopener">Ver no GitHub</a></article>
+<article class="project"><img src="images/portfolio/portfolio-4.png" alt="Calculadora"><h3>Calculadora</h3><p>Calculadora web para operações básicas do dia a dia.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/pattymarwebdev/Calculadora" target="_blank" rel="noopener">Ver no GitHub</a></article>
+<article class="project"><img src="images/portfolio/portfolio-5.jpg" alt="Gerador de Senha"><h3>Gerador de Senha</h3><p>Ferramenta para gerar senhas de forma rápida e prática.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/pattymarwebdev/Gerador-de-senha" target="_blank" rel="noopener">Ver no GitHub</a></article>
+<article class="project"><img src="images/portfolio/portfolio-6.png" alt="Clone Nike"><h3>Clone Nike</h3><p>Página inspirada em e-commerce, com foco em layout e responsividade.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://github.com/pattymarwebdev/Site-clone-nike" target="_blank" rel="noopener">Ver no GitHub</a></article>
+</div></section>
+<section class="section" id="contato"><h2>Contato</h2><div class="card contact">
+<a href="mailto:pattywebdesigner@gmail.com">pattywebdesigner@gmail.com</a>
+<a href="https://www.linkedin.com/in/patriciamarciano" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/pattymarwebdev" target="_blank" rel="noopener">GitHub</a>
+<span>Minas Gerais</span></div></section>
+</main>
+<footer>Patricia Ferreira © 2026</footer>
+<script src="js/script.js"></script>
 </body>
-
 </html>
